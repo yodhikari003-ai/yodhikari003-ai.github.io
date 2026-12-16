@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Local Poster: finishing sign-in</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Finishing sign-in…</h1>
+<p>Handing you back to Local Poster on your computer. If nothing happens, make sure Local Poster is open and try connecting again.</p>
+</main>
+<script>
+  // Sends the sign-in answer to the Local Poster app running on this same computer.
+  // Nothing is stored or sent anywhere else.
+  location.replace("http://127.0.0.1:3455/callback/" + location.search);
+</script>
+</body>
+</html>
