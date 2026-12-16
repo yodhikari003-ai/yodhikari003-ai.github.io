@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local Poster</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="wrap"><b>Local Poster</b><a class="on" href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div></header>
+<main class="wrap">
+<h1>Local Poster</h1>
+<p class="lead">A desktop app that schedules and uploads your own short videos to your own YouTube, TikTok and Instagram accounts, from your own computer.</p>
+
+<div class="card">
+<p class="yt"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg> Uses YouTube API Services</p>
+<p>Local Poster uploads videos to YouTube through the YouTube Data API. By using Local Poster with YouTube, you agree to be bound by the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See the <a href="privacy.html">Local Poster Privacy Policy</a>
+and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+</div>
+
+<h2>How it works</h2>
+<ol>
+<li><b>Add account.</b> Click Add account and connect a YouTube channel, TikTok account or Instagram account you own. You sign in on the platform's own page; Local Poster never sees your password.</li>
+<li><b>Add a post.</b> Pick a video file on your computer, write a title, caption and hashtags, choose which accounts, and pick a date and time.</li>
+<li><b>It posts on time.</b> YouTube videos are uploaded private with a scheduled publish time (<code>videos.insert</code>), and YouTube makes them public at that time. Instagram Reels and TikTok videos are sent when their time comes.</li>
+</ol>
+
+<h2>Runs on your computer</h2>
+<ul>
+<li>Local Poster runs only on your own computer, as a page at <code>http://127.0.0.1</code>. There is no Local Poster server or cloud account.</li>
+<li>Your sign-in tokens, queue and settings are stored only in files on your computer.</li>
+<li>It only uploads your videos and reads your own channel name to confirm the connection (<code>channels.list</code>). It does not read, collect or analyze other people's data, comments or analytics.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>Questions or requests: <a href="https://github.com/yodhikari003-ai/yodhikari003-ai.github.io/issues">open an issue on GitHub</a>.</p>
+</main>
+<footer><div class="wrap"><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · Uses YouTube API Services</div></footer>
+</body></html>
